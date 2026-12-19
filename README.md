@@ -4,6 +4,6 @@ Hey, I'm Carter. I enjoy working with a variety of technologies and tools to mak
 ## Currently Working On
 - ![RSS Feed Web App](https://github.com/cartrleitch/RSSFeed)
 
-## Contact Me
+## Contact Info
 ![LinkedIn](https://www.linkedin.com/in/carter-leitch/)  
 Email: me@carterleitch.dev  
