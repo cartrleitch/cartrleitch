@@ -6,4 +6,4 @@ Hey, I'm Carter. I enjoy working with a variety of technologies and tools to mak
 
 ## Contact Me
 ![LinkedIn](https://www.linkedin.com/in/carter-leitch/)  
-Email: me@carterleitch.dev
+Email: me@carterleitch.dev  
